@@ -8,4 +8,5 @@ The team is very passionate in what they do and are genuine with their actions f
 
 We will do our best to serve our community and hopefully give everyone a joyous NFT experience. Goodluck on your journey, Warriors.
 
-![Whitepaper1](https://user-images.githubusercontent.com/105852849/169276445-a63035cd-90f6-4ee7-b2e2-2518b10bac6a.jpg)
+![Whitepaper1edit111](https://user-images.githubusercontent.com/105852849/169278925-7b43c644-a0ba-4b95-b02c-b626853390f2.jpg)
+
