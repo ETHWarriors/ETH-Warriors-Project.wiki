@@ -16,5 +16,9 @@ Perfect swordsmanship is the main feature of every samurai. They prefer differen
 
 
 Leaders of each faction are already being introduced during the making of this whitepaper and will be included in the upcoming public mint. These are ultra rare and very valuable warriors that can be randomly minted by anyone!
-Minting this NFT has a special feature that will surely catch your attention. The team, together with investors, will be ready to buy out each leader of the faction for 1000$ directly from your OpenSea account right after the mint date! 
-![Whitepaper2](https://user-images.githubusercontent.com/105852849/169283204-f30ea12c-f043-4f9d-8693-ee0ef494d384.jpg)
+Minting this NFT has a special feature that will surely catch your attention. The team, together with investors, will be ready **to buy out each leader of the faction for 1000$** directly from your OpenSea account right after the mint date! 
+
+
+
+![Whitepaper3333](https://user-images.githubusercontent.com/105852849/169296864-2ae24d2d-4677-4511-bbd0-c282514d903a.jpg)
+
