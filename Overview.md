@@ -7,4 +7,5 @@ Our team consists of professionals that are more than ready to satisfy your need
 The team is very passionate in what they do and are genuine with their actions for the project. 
 
 We will do our best to serve our community and hopefully give everyone a joyous NFT experience. Goodluck on your journey, Warriors.
-![](file:///C:/Users/1/OneDrive/Рабочий%20стол/Whitepaper1.jpg)
+
+![Whitepaper1](https://user-images.githubusercontent.com/105852849/169276445-a63035cd-90f6-4ee7-b2e2-2518b10bac6a.jpg)
