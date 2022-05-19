@@ -11,7 +11,7 @@ Once our initial presale and public mint are completed, we will work on the form
 
 Fully functional merchandize store will be available soon on our website. 
 
-![yuyuy](https://user-images.githubusercontent.com/105852849/169362963-1b255f75-a94d-4b22-8a55-ef2b1f9650c1.jpg)
+![ghghg](https://user-images.githubusercontent.com/105852849/169363506-88730b10-529c-49e1-b17a-bf0080c95c41.jpg)
 
 
 
